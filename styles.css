@@ -1,0 +1,31 @@
+﻿body {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.btn {
+    width: 320px;
+    height: 40px;
+}
+
+.window {
+    display: none;
+    position: fixed;
+    width: 320px;
+    height: 380px;
+    text-align: center;
+
+}
+
+.window.active {
+    display: block;
+}
+
+.active {
+    color: white;
+    background-color: darkblue;
+}
